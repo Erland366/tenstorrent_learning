@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# tt-metal debug output (recreated on every device run)
+generated/
+
+# Local run logs and dependency backups
+output.txt
+.backup-*/
